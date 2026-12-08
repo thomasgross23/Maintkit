@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MaintKit</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="app-header">
+        <div class="header-content">
+            <h1>MaintKit</h1>
+            <p>Industrial Maintenance Preparation</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <nav class="workflow">
+            <span>1. Equipment</span>
+            <span>2. Tasks</span>
+            <span>3. Tools</span>
+        </nav>
+
+        <!-- UC-01: Equipment Search -->
+        <section class="panel" id="equipment-section">
+
+            <h2>Equipment Search</h2>
+
+            <p>Search by equipment ID or equipment name.</p>
+
+            <form id="search-form" class="search-form">
+
+                <input
+                    type="search"
+                    id="equipment-search"
+                    placeholder="Enter equipment ID or name..."
+                    aria-label="Equipment ID or name"
+                >
+
+                <button type="submit">Search</button>
+
+            </form>
+
+            <p id="search-message" role="status"></p>
+
+            <div id="search-results"></div>
+
+        </section>
+
+        <!-- FR-05: Selected Equipment Details -->
+        <section class="panel"
+                 id="equipment-details-section"
+                 hidden>
+
+            <h2>Selected Equipment</h2>
+
+            <div id="equipment-details"></div>
+
+        </section>
+
+        <!-- UC-02: Maintenance Task Selection -->
+        <section class="panel" id="task-section">
+
+            <h2>Maintenance Task Selection</h2>
+
+            <p id="task-message" role="status">
+                Select equipment to view available maintenance tasks.
+            </p>
+
+            <div id="task-list"></div>
+
+        </section>
+
+        <!-- UC-03: Tool Preparation Checklist -->
+        <section class="panel" id="tool-section">
+
+            <h2>Tool Preparation Checklist</h2>
+
+            <p id="tool-message" role="status">
+                Select a maintenance task to view associated tools.
+            </p>
+
+            <div id="tool-list"></div>
+
+            <div id="checklist-progress" hidden>
+
+                <p id="progress-text"></p>
+
+                <progress
+                    id="progress-bar"
+                    value="0"
+                    max="100"
+                    aria-label="Required tools gathered">
+                </progress>
+
+                <p id="completion-message" role="status"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>MaintKit | Software Engineering I</p>
+        <p>Demonstration Prototype</p>
+    </footer>
+
+</body>
+</html>

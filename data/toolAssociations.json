@@ -1,0 +1,80 @@
+[
+    {
+        "taskId": "MT-001",
+        "toolId": "T-001",
+        "toolName": "Combination Wrench Set",
+        "classification": "required"
+    },
+    {
+        "taskId": "MT-001",
+        "toolId": "T-002",
+        "toolName": "Socket Set",
+        "classification": "required"
+    },
+    {
+        "taskId": "MT-001",
+        "toolId": "T-003",
+        "toolName": "Torque Wrench",
+        "classification": "required"
+    },
+    {
+        "taskId": "MT-001",
+        "toolId": "T-004",
+        "toolName": "Inspection Flashlight",
+        "classification": "recommended"
+    },
+    {
+        "taskId": "MT-002",
+        "toolId": "T-005",
+        "toolName": "Laser Alignment Tool",
+        "classification": "required"
+    },
+    {
+        "taskId": "MT-002",
+        "toolId": "T-001",
+        "toolName": "Combination Wrench Set",
+        "classification": "required"
+    },
+    {
+        "taskId": "MT-003",
+        "toolId": "T-001",
+        "toolName": "Combination Wrench Set",
+        "classification": "required"
+    },
+    {
+        "taskId": "MT-003",
+        "toolId": "T-006",
+        "toolName": "Belt Tension Gauge",
+        "classification": "required"
+    },
+    {
+        "taskId": "MT-003",
+        "toolId": "T-007",
+        "toolName": "Straight Edge",
+        "classification": "recommended"
+    },
+    {
+        "taskId": "MT-004",
+        "toolId": "T-008",
+        "toolName": "Bearing Puller",
+        "classification": "required"
+    },
+    {
+        "taskId": "MT-005",
+        "toolId": "T-009",
+        "toolName": "Filter Wrench",
+        "classification": "required"
+    },
+    {
+        "taskId": "MT-006",
+        "toolId": "T-010",
+        "toolName": "Screwdriver Set",
+        "classification": "required"
+    },
+    {
+        "taskId": "MT-007",
+        "toolId": "T-004",
+        "toolName": "Inspection Flashlight",
+        "classification": "required"
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "equipmentId": "P-101",
+        "equipmentName": "Cooling Tower Supply Pump",
+        "location": "Utilities - Cooling Tower Area",
+        "equipmentType": "Centrifugal Pump"
+    },
+    {
+        "equipmentId": "F-201",
+        "equipmentName": "Cooling Tower Fan",
+        "location": "Utilities - Cooling Tower Area",
+        "equipmentType": "Industrial Fan"
+    },
+    {
+        "equipmentId": "C-301",
+        "equipmentName": "Air Compressor",
+        "location": "Utilities - Compressor Room",
+        "equipmentType": "Rotary Screw Compressor"
+    },
+    {
+        "equipmentId": "B-401",
+        "equipmentName": "Steam Boiler",
+        "location": "Utilities - Boiler Room",
+        "equipmentType": "Industrial Boiler"
+    },
+    {
+        "equipmentId": "M-501",
+        "equipmentName": "Electric Motor",
+        "location": "Utilities - Pump Room",
+        "equipmentType": "AC Induction Motor"
+    }
+]

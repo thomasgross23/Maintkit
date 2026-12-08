@@ -1,0 +1,42 @@
+[
+    {
+        "taskId": "MT-001",
+        "equipmentId": "P-101",
+        "taskName": "Mechanical Seal Replacement"
+    },
+    {
+        "taskId": "MT-002",
+        "equipmentId": "P-101",
+        "taskName": "Coupling Alignment"
+    },
+    {
+        "taskId": "MT-003",
+        "equipmentId": "F-201",
+        "taskName": "Belt Replacement"
+    },
+    {
+        "taskId": "MT-004",
+        "equipmentId": "F-201",
+        "taskName": "Bearing Replacement"
+    },
+    {
+        "taskId": "MT-005",
+        "equipmentId": "C-301",
+        "taskName": "Oil Filter Replacement"
+    },
+    {
+        "taskId": "MT-006",
+        "equipmentId": "C-301",
+        "taskName": "Air Filter Replacement"
+    },
+    {
+        "taskId": "MT-007",
+        "equipmentId": "B-401",
+        "taskName": "Burner Inspection"
+    },
+    {
+        "taskId": "MT-008",
+        "equipmentId": "B-401",
+        "taskName": "Water Level Sensor Inspection"
+    }
+]
